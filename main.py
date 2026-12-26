@@ -236,9 +236,10 @@ def shiba(c):
                  (523, 672, 538, 745, 542, 797), (261, 797), (268, 689, 289, 644, 321, 616)), TEAL, INK, 9)
     c.shape(path((289, 729), (289, 774), (520, 774), (530, 796), (263, 796), (273, 737)), '#245b58', None)
     c.stroke(path((303, 674), (286, 726, 287, 768)), '#548e7f', 5)
-    c.shape(path((355, 710), (461, 710), (458, 761, 447, 778, 409, 778),
-                 (368, 778, 356, 758, 355, 710)), '#337f74', '#173f3e', 6)
-    c.stroke([(366, 722), (451, 722)], '#85ad94', 3)
+    # Raise pocket opening above crossed forearm; warm seam defines workwear.
+    c.shape(path((355, 694), (461, 694), (458, 761, 447, 778, 409, 778),
+                 (368, 778, 356, 758, 355, 694)), '#468e7e', '#173f3e', 6)
+    c.stroke([(366, 706), (451, 706)], '#d9c99a', 4)
     for x, y in ((330, 637), (478, 642)):
         c.oval(x, y, 6, 6, '#dcb46d', '#244c46', 3)
     # Shirt collar and red neckerchief; no insignia.
@@ -303,9 +304,10 @@ def shiba(c):
     c.ellipse(478, 458, 12, 4, '#887369')
     c.stroke(path((482, 482), (484, 495), (475, 505, 459, 501)), INK, 5)
     c.stroke(path((484, 495), (506, 512, 521, 493)), INK, 5)
-    c.shape(path((512, 502), (531, 503, 540, 514, 532, 524),
-                 (524, 536, 511, 520, 512, 502)), '#ef968f', INK, 4)
-    c.stroke([(520, 510), (527, 521)], '#c6696a', 2.5)
+    # Broader side tongue retains pink silhouette at thumbnail size.
+    c.shape(path((512, 502), (535, 502, 552, 516, 541, 531),
+                 (530, 547, 513, 528, 512, 502)), '#ed8c91', INK, 4)
+    c.stroke(path((521, 510), (529, 517, 533, 529)), '#bb6069', 3)
     # One sweat bead, not a second eye.
     c.shape(path((286, 362), (275, 379, 271, 386, 279, 393),
                  (291, 401, 302, 388, 296, 378), (286, 362)), '#aad6cf', INK, 4)
@@ -403,10 +405,10 @@ def pitcher_and_stream(c):
     c.stroke(path((655, 458), (665, 453, 675, 461)), '#9a5b32', 4)
     c.shape(path((657, 479), (670, 485, 680, 480, 687, 473),
                  (677, 490, 661, 490, 657, 479)), '#f7d7a4', None)
-    # Continuous stream above coffee layer; modest warm edge protects contrast.
+    # At 128px thumbnail size, retain a full-pixel milk core and warm dark edge.
     stream = path((770, 508), (779, 546, 757, 589, 748, 652))
-    c.stroke(stream, '#b78558', 9)
-    c.stroke(stream, '#fffbea', 6)
+    c.stroke(stream, '#8b6045', 12)
+    c.stroke(stream, '#fffbea', 9)
     c.ellipse(748, 653, 8, 3.5, '#fff9e7')
     for x, y, r in ((786, 538, 3), (771, 574, 2.5), (758, 621, 2)):
         c.ellipse(x, y, r, r * 1.4, '#fffbea')
